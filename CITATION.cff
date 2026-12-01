@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this collection and credit Mandelstamm as translator and Maimonides as author."
 type: dataset
-version: "1.1.0"
+version: "1.1.1"
 
 date-released: "2026-12-01"
 title: "Mandelstamm – Mischne Tora: German texts from Safran and Sefaria"
@@ -9,7 +9,7 @@ authors:
   - family-names: Itkin
     given-names: Igor Mendel
 repository-code: "https://github.com/mitkin89/mandelstamm-mischne-tora"
-url: "https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.0"
+url: "https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.1"
 license: CC-BY-4.0
 keywords: [Maimonides, Mishneh Torah, Mandelstamm, German translation, Halakhah, Sefaria]
 abstract: "Thirty-nine German Mandelstamm parts selected from Safran and Sefaria, with Safran priority, 12 archived Sefaria comparisons, reversible Kings and Wars corrections, source metadata and checksums. Source-specific license notices are documented separately."
@@ -17,4 +17,4 @@ abstract: "Thirty-nine German Mandelstamm parts selected from Safran and Sefaria
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24528330"
-    description: "Archived first release 1.0.0; this citation describes 1.1.0."
+    description: "Archived first release 1.0.0; this citation describes 1.1.1."

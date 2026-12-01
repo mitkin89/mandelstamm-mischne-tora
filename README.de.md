@@ -106,10 +106,14 @@ Der normale Export verwendet die gespeicherten Sefaria-Dateien und committed Saf
 
 Originale Lizenz- und Editionsfelder bleiben unverändert. Alle Safran-Hauptdateien sind als `Public Domain` gekennzeichnet, außer „Sanhedrin“, dessen Feld `unknown` lautet. Das wird nicht stillschweigend umgedeutet. Neue Dokumentation und redaktionelle Aufbereitung: CC BY 4.0; Skripte MIT. Siehe [LICENSE.md](LICENSE.md).
 
-Igor Mendel Itkin (Hg.): *Mandelstamm – Mischne Tora: deutsche Texte aus Safran und Sefaria*. Version 1.1.0, 2026. https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.0. Bitte zusätzlich Mandelstamm als Übersetzer, Maimonides als Verfasser und den verwendeten Commit beziehungsweise die Version nennen. [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (Hg.): *Mandelstamm – Mischne Tora: deutsche Texte aus Safran und Sefaria*. Version 1.1.1, 2026. https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.1. Bitte zusätzlich Mandelstamm als Übersetzer, Maimonides als Verfasser und den verwendeten Commit beziehungsweise die Version nennen. [CITATION.cff](CITATION.cff).
 
 Version 1.0.0: [GitHub-Release](https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.0.0).
 
+
+## Änderungen in 1.1.1 (2026-12-01)
+
+- Zenodo-Metadaten (`.zenodo.json`) mit richtiger Versionsangabe; Inhalt wie 1.1.0.
 
 ## Änderungen in 1.1.0 (2026-12-01)
 
