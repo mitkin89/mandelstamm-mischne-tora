@@ -106,6 +106,13 @@ Der normale Export verwendet die gespeicherten Sefaria-Dateien und committed Saf
 
 Originale Lizenz- und Editionsfelder bleiben unverändert. Alle Safran-Hauptdateien sind als `Public Domain` gekennzeichnet, außer „Sanhedrin“, dessen Feld `unknown` lautet. Das wird nicht stillschweigend umgedeutet. Neue Dokumentation und redaktionelle Aufbereitung: CC BY 4.0; Skripte MIT. Siehe [LICENSE.md](LICENSE.md).
 
-Igor Mendel Itkin (Hg.): *Mandelstamm – Mischne Tora: deutsche Texte aus Safran und Sefaria*. Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24528330. Bitte zusätzlich Mandelstamm als Übersetzer, Maimonides als Verfasser und den verwendeten Commit beziehungsweise die Version nennen. [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (Hg.): *Mandelstamm – Mischne Tora: deutsche Texte aus Safran und Sefaria*. Version 1.1.0, 2026. https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.0. Bitte zusätzlich Mandelstamm als Übersetzer, Maimonides als Verfasser und den verwendeten Commit beziehungsweise die Version nennen. [CITATION.cff](CITATION.cff).
 
 Version 1.0.0: [GitHub-Release](https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.0.0).
+
+
+## Änderungen in 1.1.0 (2026-12-01)
+
+- Quellenverweise mit Safran e4f755c synchronisiert: ältere Zitationsschreibungen, Mischna ohne vorangestelltes M sowie Blatt-/Spalten- und Midraschangaben.
+- Die deutschen Haupttexte, die Auswahl mit Safran-Vorrang und die vorhandene Korrekturgeschichte bleiben erhalten.
+- Standalone-Prüfung bestanden: 39 Teile, 462 Kapitel, 6.296 nichtleere Halachot, zwölf Sefaria-Überlappungen mit Safran-Vorrang und 23 reversible Korrekturen.

@@ -106,6 +106,12 @@ Normal synchronization reuses local Sefaria snapshots and committed Safran input
 
 Source-specific licenses and editorial metadata are retained. Safran main files state `Public Domain`, except Sanhedrin, whose field is `unknown`; this is not silently reclassified. New documentation/editorial preparation: CC BY 4.0; scripts MIT. See [LICENSE.md](LICENSE.md).
 
-Igor Mendel Itkin (ed.): *Mandelstamm – Mischne Tora: German texts from Safran and Sefaria*. Version 1.0.0, 2026. https://doi.org/10.5281/zenodo.24528330. Please also credit Mandelstamm as translator, Maimonides as author, and specify the commit/version used. [CITATION.cff](CITATION.cff).
+Igor Mendel Itkin (ed.): *Mandelstamm – Mischne Tora: German texts from Safran and Sefaria*. Version 1.1.0, 2026. https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.1.0. Please also credit Mandelstamm as translator, Maimonides as author, and specify the commit/version used. [CITATION.cff](CITATION.cff).
 
 Version 1.0.0: [GitHub release](https://github.com/mitkin89/mandelstamm-mischne-tora/releases/tag/1.0.0).
+
+
+## Changes in 1.1.0 (2026-12-01)
+
+- Synchronize the Safran-derived files and source references with commit e4f755c, including older citation spellings, Mishnah references without an M prefix, folio/column citations and Midrash forms.
+- Retain the documented edition selection, source-specific rights, reference structure and unresolved editorial limitations. Standalone validation passes.
